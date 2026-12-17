@@ -89,7 +89,6 @@ Lütfen katkıda bulunurken bilimsel doğruluğa ve anlaşılır bir dil kullanm
 
 Bu proje **MIT Lisansı** ile lisanslanmıştır. Daha fazla bilgi için `LICENSE` dosyasına göz atabilirsiniz. Dilediğiniz gibi kullanabilir, kopyalayabilir ve geliştirebilirsiniz.
 
-```ਊ瀼愠楬湧∽散瑮牥㸢 㰠畳㹢敄楳湧戠⁹猼牴湯㹧牁瑡䐠湹浡捩㱳猯牴湯㹧⼼畳㹢㰊瀯ਾ
 
 ---
 
@@ -100,3 +99,5 @@ Bu proje **MIT Lisansı** ile lisanslanmıştır. Daha fazla bilgi için `LICENS
 <sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#readme">↑ Başa Dön</a></sub>
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
+
+```
